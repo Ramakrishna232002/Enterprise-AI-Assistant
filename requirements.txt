@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+langchain
+faiss-cpu
+sentence-transformers
+pypdf
+python-dotenv
+mlflow
+tqdm
+numpy
+pandas
+scikit-learn

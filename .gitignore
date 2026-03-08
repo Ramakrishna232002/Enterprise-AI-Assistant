@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment files
+.env
+
+# Virtual environments
+venv/
+
+# OS files
+.DS_Store
+
+# ML artifacts
+vector_store/
+mlruns/
+data/processed/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
